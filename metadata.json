@@ -1,0 +1,6 @@
+{
+  "name": "GlassTouch Macro",
+  "description": "Glass-Overlay Macro Assistant with gorgeous fiberglass stylings, delayed click, custom macros, and Arabic default localization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">جلاس تاتش ماكرو</string>
+    <string name="app_title">GlassTouch Macro</string>
+    <string name="onboarding_title">التراخيص وإعدادات الخدمة</string>
+    <string name="perm_overlay">الظهور فوق التطبيقات الأخرى</string>
+    <string name="perm_accessibility">خدمة إمكانية الوصول (لإرسال النقرات)</string>
+    <string name="perm_grant">منح الصلاحية</string>
+    <string name="perm_granted">نشط ومفعل</string>
+    <string name="global_switch">المفتاح العام للمساعد</string>
+    <string name="service_running">المساعد عائم ومفعل</string>
+    <string name="service_stopped">المساعد متوقف حالياً</string>
+    <string name="control_panel">لوحة التحكم والتخصيص</string>
+    <string name="button_size">حجم الأزرار العائمة</string>
+    <string name="button_opacity">مستوى شفافية الزجاج</string>
+    <string name="delay_duration">مدة الانتظار (0.1 إلى 500 مللي ثانية)</string>
+    <string name="delayed_click_mode">زر النقر المؤجل العائم</string>
+    <string name="macro_mode">منظومة الماكرو (رئيسي وتابع)</string>
+    <string name="proxy_click_mode">نقر الاختصار البعيد (للإبهام)</string>
+    <string name="invisible_mode">الوضع المخفي بالكامل (إخفاء مؤقت)</string>
+    <string name="show_floating">إظهار الأزرار العائمة</string>
+    <string name="hide_floating">إخفاء الأزرار العائمة</string>
+    <string name="instructions_title">تعليمات سريعة وكيفية عمل الماكرو</string>
+    <string name="instructions_text">1. قم بتفعيل الخيارين بالأعلى (الظهور فوق التطبيقات ومحاكاة النقر بملف وصول الماكرو).\n2. النقر المؤجل: عند لمس زر النقر وتحريره، سيقوم التطبيق بالنقر بالخلفية على نفس الموضع بعد فترة انتظار تحددها بالسلايدر.\n3. منظومة الماكرو: ضع رمز الأزرار التابعة (Slaves) بأي مكان ثم المس الزر الرئيسي (Master) لتنفيذ جميع النقرات المتتابعة تلقائياً.\n4. اختصار الإبهام: يجنبك مد ذراعك للأعلى، ضع زر (مُشغل) قرب يدك وزر (الهدف) بالأعلى، لمسة المشغل تعني نقر الهدف فورياً.\n5. الوضع المخفي: يتيح لك استخدام الشاشة بالكامل بدون تداخل الأزرار بنقرة سريعة من شريط التنبيهات أو قائمة التحكم العائمة.</string>
+    <string name="macro_point_label">تابع</string>
+    <string name="master_point_label">رئيسي</string>
+    <string name="trigger_point_label">مُشغل</string>
+    <string name="target_point_label">الهدف</string>
+    <string name="delayed_point_label">مؤجل</string>
+    <string name="add_btn">إضافة زر تابع</string>
+    <string name="clear_btn">حذف أزرار الماكرو</string>
+</resources>

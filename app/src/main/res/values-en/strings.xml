@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">GlassTouch Macro</string>
+    <string name="app_title">GlassTouch Macro</string>
+    <string name="onboarding_title">Permissions and Service Settings</string>
+    <string name="perm_overlay">Display Over Other Apps</string>
+    <string name="perm_accessibility">Accessibility Service (To Dispatch Taps)</string>
+    <string name="perm_grant">Grant Permission</string>
+    <string name="perm_granted">Active and Granted</string>
+    <string name="global_switch">Global Service Switch</string>
+    <string name="service_running">Assistant Overlay Active</string>
+    <string name="service_stopped">Assistant Overlay Stopped</string>
+    <string name="control_panel">Control and Customization Panel</string>
+    <string name="button_size">Floating Button Size</string>
+    <string name="button_opacity">Glass Opacity Level</string>
+    <string name="delay_duration">Click Countdown Delay (0.1 - 500 ms)</string>
+    <string name="delayed_click_mode">Floating Delayed Click Button</string>
+    <string name="macro_mode">Macro System (Master and Slaves)</string>
+    <string name="proxy_click_mode">Remote Thumb Shortcut (Proxy Click)</string>
+    <string name="invisible_mode">Completely Invisible UI (Temp Hide)</string>
+    <string name="show_floating">Show Floating Buttons</string>
+    <string name="hide_floating">Hide Floating Buttons</string>
+    <string name="instructions_title">Quick Instructions and Automation Guide</string>
+    <string name="instructions_text">"1. Enable both permissions above (Overlay over other apps and macro accessibility clicks).\n2. Delayed Click: When you touch and release the floater, a tap executes directly transparently in background after the selected delay slider.\n3. Macro System: Position 'Slave' buttons anywhere, then tap the 'Master' button to sequentially simulate clicks on all sub-positions.\n4. Remote Shortcut: Avoid stretching your arm. Place 'Trigger' near your thumb and 'Target' far at the top. Tapping trigger immediately clicks targets.\n5. Invisible Mode: Let's you use background screen naturally. Turn it on/off with persistent notification or floating side mini-button."</string>
+    <string name="macro_point_label">Slave</string>
+    <string name="master_point_label">Master</string>
+    <string name="trigger_point_label">Trigger</string>
+    <string name="target_point_label">Target</string>
+    <string name="delayed_point_label">Delayed</string>
+    <string name="add_btn">Add Slave Button</string>
+    <string name="clear_btn">Delete Macro Buttons</string>
+</resources>
